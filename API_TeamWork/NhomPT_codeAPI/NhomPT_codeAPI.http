@@ -1,0 +1,6 @@
+@NhomPT_codeAPI_HostAddress = http://localhost:5001
+
+GET {{NhomPT_codeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

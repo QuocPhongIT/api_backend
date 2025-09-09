@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace _1721031008_BT1_4.DTO;
+
+public partial class ShipperDTO
+{
+    public int Id { get; set; }
+
+    public string CompanyName { get; set; } = null!;
+
+    public string? Phone { get; set; }
+
+    public int? AddressId { get; set; }
+
+    public int? Status { get; set; }
+
+}

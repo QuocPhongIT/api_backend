@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace _1721031008_BT1_4.DTO;
+
+public partial class CategoryDTO
+{
+    public int Id { get; set; }
+
+    public string CategoryName { get; set; } = null!;
+
+    public int? ParentId { get; set; }
+
+    public string? Description { get; set; }
+
+
+    public int? Status { get; set; }
+
+
+}

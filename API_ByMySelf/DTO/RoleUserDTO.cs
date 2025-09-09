@@ -1,0 +1,20 @@
+﻿namespace _1721031008_BT1_4.DTO
+{
+    public class RoleUserDTO
+    {
+        public int Id { get; set; }
+
+        public int RoleId { get; set; }
+
+        public int AccountId { get; set; }
+        public DateTime? CreatedAt { get; set; }
+
+        public int? CreatedBy { get; set; }
+
+        public DateTime? UpdatedAt { get; set; }
+
+        public int? UpdatedBy { get; set; }
+
+        public int Status { get; set; }
+    }
+}

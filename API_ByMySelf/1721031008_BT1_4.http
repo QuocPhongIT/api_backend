@@ -1,0 +1,6 @@
+@_1721031008_BT1_4_HostAddress = http://localhost:5215
+
+GET {{_1721031008_BT1_4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
